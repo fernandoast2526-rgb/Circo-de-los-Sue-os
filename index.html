@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Casa - Mi Juego</title>
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.52.0/dist/phaser.min.js"></script>
+  <style>
+    body { margin: 0; padding: 0; background: #000; overflow: hidden; }
+    canvas { display: block; }
+  </style>
+</head>
+<body>
+  <script src="menu.js"></script>
+  <script src="lobby.js"></script>
+  <script src="cuarto.js"></script>
+  <script src="pasillo.js"></script>
+  <script src="closet.js"></script>
+  <script src="sala.js"></script>
+  <script src="nivel2.js"></script>
+
+  <script src="cocina.js"></script>
+  <script src="pantalla.js"></script>
+  <script src="pasi.js"></script>
+
+  <script src="nivel4.js"></script>
+  <script src="ventana.js"></script>
+
+  <script src="main.js"></script>
+
+  <script>
+    window.addEventListener('load', () => {
+      const checkCanvas = setInterval(() => {
+        const canvas = document.querySelector('canvas');
+        if (canvas) {
+          clearInterval(checkCanvas);
+          canvas.addEventListener('contextmenu', (e) => {
+            e.preventDefault();
+          });
+        }
+      }, 100);
+    });
+  </script>
+</body>
+</html>
